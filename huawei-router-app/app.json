@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Router Control",
+    "slug": "huawei-router-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0F172A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.sadain.routercontrol",
+      "permissions": [
+        "ACCESS_NETWORK_STATE",
+        "ACCESS_WIFI_STATE",
+        "INTERNET"
+      ],
+      "usesCleartextTraffic": true
+    }
+  }
+}
